@@ -1,0 +1,10 @@
+{
+  "description": {
+    "language": "dotnet-isolated",
+    "extensions": [ ".dll" ],
+    "defaultExecutablePath": "dotnet",
+    "defaultWorkerPath": "AzureFunctions.IsolatedProcess.Webhook.dll",
+    "workerIndexing": "true",
+    "canUsePlaceholder": true
+  }
+}

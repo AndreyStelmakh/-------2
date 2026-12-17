@@ -1,0 +1,28 @@
+[
+  {
+    "name": "TelegramBot3",
+    "scriptFile": "AzureFunctions.IsolatedProcess.Webhook.dll",
+    "entryPoint": "Telegram.Bot.Examples.AzureFunctions.IsolatedProcess.Webhook.TelegramBot3.Run",
+    "language": "dotnet-isolated",
+    "properties": {
+      "IsCodeless": false
+    },
+    "bindings": [
+      {
+        "name": "request",
+        "direction": "In",
+        "type": "httpTrigger",
+        "authLevel": "Anonymous",
+        "methods": [
+          "post"
+        ],
+        "properties": {}
+      },
+      {
+        "name": "$return",
+        "type": "http",
+        "direction": "Out"
+      }
+    ]
+  }
+]
