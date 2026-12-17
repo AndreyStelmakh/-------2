@@ -7,11 +7,11 @@ public class UpdateService(ITelegramBotClient botClient, ILogger<UpdateService> 
 {
     public async Task EchoAsync(Update update)
     {
-        logger.LogInformation("Invoked telegram update function");
+        logger.LogInformation("Invoked telegram update function 8576456435");
 
         if (update is not { Message: { } message }) return;
 
-        logger.LogInformation("{ChatId}: {MessageText}", message.Chat.Id, message.Text);
+        logger.LogInformation("{ChatId}: {MessageText} 5433676787", message.Chat.Id, message.Text);
         await botClient.SendMessage(message.Chat, $"Echo : {message.Text}" + Environment.NewLine + 
                                                   $"Hello, {message.From.FirstName}!" + Environment.NewLine +
                                                   $"Приветы!"); 

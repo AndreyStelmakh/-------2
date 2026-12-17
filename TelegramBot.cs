@@ -14,7 +14,7 @@ public class TelegramBot3(ILogger<TelegramBot3> logger, UpdateService updateServ
     [Function("TelegramBot3")]
     public async Task<HttpResponseData> Run([HttpTrigger(AuthorizationLevel.Anonymous, "post")] HttpRequestData request)
     {
-        logger.LogInformation("C# HTTP trigger function processed a request.");
+        logger.LogInformation("C# HTTP trigger function processed a request. 45567786");
         var response = request.CreateResponse(HttpStatusCode.OK);
         try
         {
@@ -22,7 +22,7 @@ public class TelegramBot3(ILogger<TelegramBot3> logger, UpdateService updateServ
             var update = JsonSerializer.Deserialize<Update>(body, JsonBotAPI.Options);
             if (update is null)
             {
-                logger.LogWarning("Unable to deserialize Update object.");
+                logger.LogWarning("Unable to deserialize Update object. 98563463");
                 return response;
             }
 
@@ -30,7 +30,7 @@ public class TelegramBot3(ILogger<TelegramBot3> logger, UpdateService updateServ
         }
         catch (Exception e)
         {
-            logger.LogError("Exception: {Message}", e.Message);
+            logger.LogError("Exception 54645462: {Message}", e.Message);
         }
         return response;
     }
