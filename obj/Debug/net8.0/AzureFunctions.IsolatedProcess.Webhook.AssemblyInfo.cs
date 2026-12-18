@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AzureFunctions.IsolatedProcess.Webhook")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+37d8a4fe0b09640dd8a007a1edb07a6c5c0ae41a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5b85b0b8b05174654b41f711f63c7fbcb3e02a9b")]
 [assembly: System.Reflection.AssemblyProductAttribute("AzureFunctions.IsolatedProcess.Webhook")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AzureFunctions.IsolatedProcess.Webhook")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

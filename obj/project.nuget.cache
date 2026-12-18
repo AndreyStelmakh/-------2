@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "oqEOtPLmh/8=",
+  "dgSpecHash": "mv/CaO+Tnb0=",
   "success": true,
   "projectFilePath": "C:\\_dev\\AzureLearning\\Решение2\\AzureFunctions.IsolatedProcess.Webhook.csproj",
   "expectedPackageFiles": [
@@ -20,7 +20,7 @@
     "C:\\Users\\79254\\.nuget\\packages\\microsoft.azure.functions.worker.sdk\\2.1.0\\microsoft.azure.functions.worker.sdk.2.1.0.nupkg.sha512",
     "C:\\Users\\79254\\.nuget\\packages\\microsoft.azure.functions.worker.sdk.analyzers\\1.2.2\\microsoft.azure.functions.worker.sdk.analyzers.1.2.2.nupkg.sha512",
     "C:\\Users\\79254\\.nuget\\packages\\microsoft.azure.functions.worker.sdk.generators\\1.4.0\\microsoft.azure.functions.worker.sdk.generators.1.4.0.nupkg.sha512",
-    "C:\\Users\\79254\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\6.0.0\\microsoft.bcl.asyncinterfaces.6.0.0.nupkg.sha512",
+    "C:\\Users\\79254\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\11.0.1\\microsoft.bcl.asyncinterfaces.11.0.1.nupkg.sha512",
     "C:\\Users\\79254\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.0\\microsoft.extensions.configuration.10.0.0.nupkg.sha512",
     "C:\\Users\\79254\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.0\\microsoft.extensions.configuration.abstractions.10.0.0.nupkg.sha512",
     "C:\\Users\\79254\\.nuget\\packages\\microsoft.extensions.configuration.binder\\10.0.0\\microsoft.extensions.configuration.binder.10.0.0.nupkg.sha512",
@@ -49,12 +49,18 @@
     "C:\\Users\\79254\\.nuget\\packages\\microsoft.extensions.options\\10.0.0\\microsoft.extensions.options.10.0.0.nupkg.sha512",
     "C:\\Users\\79254\\.nuget\\packages\\microsoft.extensions.options.configurationextensions\\10.0.0\\microsoft.extensions.options.configurationextensions.10.0.0.nupkg.sha512",
     "C:\\Users\\79254\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.0\\microsoft.extensions.primitives.10.0.0.nupkg.sha512",
+    "C:\\Users\\79254\\.nuget\\packages\\system.buffers\\4.6.1\\system.buffers.4.6.1.nupkg.sha512",
     "C:\\Users\\79254\\.nuget\\packages\\system.clientmodel\\1.1.0\\system.clientmodel.1.1.0.nupkg.sha512",
+    "C:\\Users\\79254\\.nuget\\packages\\system.diagnostics.diagnosticsource\\10.0.0\\system.diagnostics.diagnosticsource.10.0.0.nupkg.sha512",
     "C:\\Users\\79254\\.nuget\\packages\\system.diagnostics.eventlog\\10.0.0\\system.diagnostics.eventlog.10.0.0.nupkg.sha512",
     "C:\\Users\\79254\\.nuget\\packages\\system.io.pipelines\\11.0.1\\system.io.pipelines.11.0.1.nupkg.sha512",
+    "C:\\Users\\79254\\.nuget\\packages\\system.memory\\4.6.3\\system.memory.4.6.3.nupkg.sha512",
     "C:\\Users\\79254\\.nuget\\packages\\system.memory.data\\6.0.0\\system.memory.data.6.0.0.nupkg.sha512",
+    "C:\\Users\\79254\\.nuget\\packages\\system.numerics.vectors\\4.5.0\\system.numerics.vectors.4.5.0.nupkg.sha512",
+    "C:\\Users\\79254\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.1.2\\system.runtime.compilerservices.unsafe.6.1.2.nupkg.sha512",
     "C:\\Users\\79254\\.nuget\\packages\\system.text.encodings.web\\11.0.1\\system.text.encodings.web.11.0.1.nupkg.sha512",
     "C:\\Users\\79254\\.nuget\\packages\\system.text.json\\11.0.1\\system.text.json.11.0.1.nupkg.sha512",
+    "C:\\Users\\79254\\.nuget\\packages\\system.threading.tasks.extensions\\4.6.3\\system.threading.tasks.extensions.4.6.3.nupkg.sha512",
     "C:\\Users\\79254\\.nuget\\packages\\telegram.bot\\22.10.5.2\\telegram.bot.22.10.5.2.nupkg.sha512"
   ],
   "logs": []

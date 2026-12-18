@@ -63,4 +63,3 @@ C:\_dev\AzureLearning\Решение2\bin\Release\net8.0\publish\System.Text.Jso
 C:\_dev\AzureLearning\Решение2\bin\Release\net8.0\publish\Telegram.Bot.dll
 C:\_dev\AzureLearning\Решение2\bin\Release\net8.0\publish\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
 C:\_dev\AzureLearning\Решение2\bin\Release\net8.0\publish\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
-C:\_dev\AzureLearning\Решение2\bin\Release\net8.0\publish\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll

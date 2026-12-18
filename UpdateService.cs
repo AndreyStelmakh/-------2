@@ -11,9 +11,9 @@ public class UpdateService(ITelegramBotClient botClient, ILogger<UpdateService> 
 
         if (update is not { Message: { } message }) return;
 
-        logger.LogInformation("{ChatId}: {MessageText} 5433676787", message.Chat.Id, message.Text);
+        logger.LogInformation("{ChatId}: {MessageText} : 5433676787", message.Chat.Id, message.Text);
         await botClient.SendMessage(message.Chat, $"Echo : {message.Text}" + Environment.NewLine + 
                                                   $"Hello, {message.From.FirstName}!" + Environment.NewLine +
-                                                  $"Приветы!"); 
+                                                  $"Thank you for your message!"); 
     }
 }
